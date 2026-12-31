@@ -20,3 +20,8 @@
 @media(max-width:820px){.pics .book>div:first-child{padding-right:12px;padding-bottom:40px}.pics .book>div:last-child{padding-left:12px;padding-top:40px}
 .pics .book>div:first-child::before,.pics .book>div:first-child::after{border-radius:6px 6px 0 0;clip-path:none}.pics .book>div:last-child::before,.pics .book>div:last-child::after{border-radius:0 0 6px 6px;clip-path:none}
 .pics .book>div:first-child::after{background:linear-gradient(0deg,rgba(45,28,8,.8),rgba(60,40,14,.42) 7px,rgba(80,56,22,.18) 24px,transparent 70px)}.pics .book>div:last-child::after{background:linear-gradient(rgba(45,28,8,.6),rgba(60,40,14,.3) 6px,rgba(80,56,22,.12) 22px,transparent 60px)}}
+
+/* a larger book: rows of three smaller stamps */
+@media(min-width:821px){.pics .book{--bw:min(1320px,100vw - 48px);width:var(--bw);margin-inline:calc((100% - var(--bw))/2)}.pics .book>div{grid-template-columns:repeat(3,1fr);gap:34px 20px;padding:44px 34px;align-content:start}.pics .book>div:first-child{padding-right:60px}.pics .book>div:last-child{padding-left:60px}.pics .stamp{max-width:176px}.next{width:78%;max-width:146px;font-size:1rem}}
+@media(max-width:820px){.pics .stamp{width:90%;max-width:176px}.pics .book>div:first-child>:last-child:nth-child(odd){grid-column:1/-1;width:45%}}
+@media(min-width:821px) and (max-width:1050px){.pics .book>div{gap:24px 10px;padding:32px 16px}.pics .book>div:first-child{padding-right:36px}.pics .book>div:last-child{padding-left:36px}.next{font-size:.85rem}}
