@@ -297,3 +297,6 @@ footer .touch{margin:0 auto 18px;font-size:clamp(1.25rem,1.8vw,1.5rem);font-weig
 @media(min-width:820.01px) and (max-width:1000px){.nudge{width:6.2em;white-space:normal;text-align:right;bottom:-72px}}
 /* Wikipedia links: normal text with a thin gold underline */
 .wiki{color:inherit;text-decoration:underline var(--gold) 1.5px;text-underline-offset:4px;transition:color .15s}.wiki:hover{color:var(--gold)}
+/* Contact links under the title on the home page */
+.hero .reach{margin-top:clamp(18px,3.6svh,36px)}.hero .reach .social{margin:0;gap:16px}.hero .reach .social a{width:48px;height:48px}.hero .reach .social svg{width:25px}.hero .reach .social .flickr svg{width:41px}
+.hero>div:not([aria-hidden]){padding-bottom:calc(var(--th)*.8)}
