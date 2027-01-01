@@ -65,3 +65,5 @@ figure{margin:0}figure a,.play{display:block}figure img{width:100%;border:7px so
 @media(min-width:820.01px) and (max-width:1060px){#flow{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);column-gap:24px}#flow .scale{max-width:calc(100% - 96px);margin-left:72px;padding:0 6px;font-size:.95rem}#flow .views{gap:6px}#flow .views button{padding:8px 10px;font-size:1rem}#flow .go{gap:8px}#flow .go button{padding:10px 14px}}
 /* Float serve tag on the volleyball demos */
 .knobs .float{font-style:normal;font-weight:700;font-size:.85rem;line-height:1;align-self:center;padding:5px 10px;border-radius:99px;background:var(--gold);color:var(--pine);margin:-4px auto -4px 10px}.knobs .float[hidden]{display:none}
+/* CAD models in 3D: wide, and a little taller on big screens */
+.key3d.long{max-width:900px;height:clamp(320px,46vh,460px)}.key3d.tall{height:clamp(340px,54vh,540px)}
